@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "WWW",
+    "WEW",
+    "WWW"
+  ],
+  "key": {
+    "W": "minecraft:white_wool",
+    "E": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "elevator:white_elevator",
+    "count": 1
+  }
+}

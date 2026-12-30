@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "elevator:block/light_gray_elevator"
+  }
+}

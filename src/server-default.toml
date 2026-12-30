@@ -1,0 +1,5 @@
+# Maximum vertical distance in blocks. Values are clamped to 3 through 4064.
+range = 384
+
+# Require the destination elevator to have the same color as the source.
+same_color = false

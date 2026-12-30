@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "elevator:block/light_gray_elevator"
+    }
+  }
+}

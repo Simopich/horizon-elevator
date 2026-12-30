@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "elevator:block/magenta_elevator",
+    "side": "elevator:block/magenta_elevator_side",
+    "bottom": "elevator:block/magenta_elevator"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "elevator:block/lime_elevator"
+    }
+  }
+}

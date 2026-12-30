@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "elevator",
+  "ingredients": [
+    "#elevator:elevators",
+    "minecraft:yellow_dye"
+  ],
+  "result": {
+    "id": "elevator:yellow_elevator",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "elevator:block/yellow_elevator"
+    }
+  }
+}

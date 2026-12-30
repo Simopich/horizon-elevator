@@ -1,0 +1,20 @@
+{
+  "values": [
+    "elevator:white_elevator",
+    "elevator:orange_elevator",
+    "elevator:magenta_elevator",
+    "elevator:light_blue_elevator",
+    "elevator:yellow_elevator",
+    "elevator:lime_elevator",
+    "elevator:pink_elevator",
+    "elevator:gray_elevator",
+    "elevator:light_gray_elevator",
+    "elevator:cyan_elevator",
+    "elevator:purple_elevator",
+    "elevator:blue_elevator",
+    "elevator:brown_elevator",
+    "elevator:green_elevator",
+    "elevator:red_elevator",
+    "elevator:black_elevator"
+  ]
+}

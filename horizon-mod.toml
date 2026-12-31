@@ -1,6 +1,6 @@
 id = "elevator"
 name = "Elevator Mod"
-version = "0.1.0"
+version = "0.1.1"
 description = "Craft colored elevators and jump or sneak to travel between floors."
 authors = ["Simopich"]
 license = "MIT"
@@ -9,5 +9,5 @@ side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "649e3805d74ca351edb0f3d7de070db43b757edaf4ee3ed3df46f0b0593c3e80fa08d6dfd271543ba3626b59f0d78e7d49056680b493ca5b45bfc3c0f59776a5"
+sha512 = "aa0bd2c536fcab730aeee027a6c75ae8445449d3a0762150701be3dc4f3300c66717967913c2c3a2fb962cab9d3ffed1570144107d1e4ca5bea21d75fe32a3b3"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
